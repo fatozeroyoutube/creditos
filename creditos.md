@@ -1,4 +1,4 @@
-# 📜 Créditos de Imagens – Canal OffMine
+# 📜 Créditos de Imagens – Canal Fato Zero
 
 Reúne as fontes e atribuições das imagens utilizadas nos vídeos do canal, conforme licenças livres e domínio público disponíveis no Wikimedia Commons e outras fontes públicas.
 
@@ -100,4 +100,4 @@ Reúne as fontes e atribuições das imagens utilizadas nos vídeos do canal, co
 
 ---
 
-© Canal OffMine — todas as imagens utilizadas em conformidade com suas licenças originais.
+© Canal Fato Zero — todas as imagens utilizadas em conformidade com suas licenças originais.
